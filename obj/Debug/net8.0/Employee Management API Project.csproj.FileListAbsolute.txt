@@ -1,0 +1,33 @@
+C:\Users\HP\RiderProjects\Employee Management API Project\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\HP\RiderProjects\Employee Management API Project\bin\Debug\net8.0\appsettings.json
+C:\Users\HP\RiderProjects\Employee Management API Project\bin\Debug\net8.0\global.json
+C:\Users\HP\RiderProjects\Employee Management API Project\bin\Debug\net8.0\Employee Management API Project.exe
+C:\Users\HP\RiderProjects\Employee Management API Project\bin\Debug\net8.0\Employee Management API Project.deps.json
+C:\Users\HP\RiderProjects\Employee Management API Project\bin\Debug\net8.0\Employee Management API Project.runtimeconfig.json
+C:\Users\HP\RiderProjects\Employee Management API Project\bin\Debug\net8.0\Employee Management API Project.dll
+C:\Users\HP\RiderProjects\Employee Management API Project\bin\Debug\net8.0\Employee Management API Project.pdb
+C:\Users\HP\RiderProjects\Employee Management API Project\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\HP\RiderProjects\Employee Management API Project\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\HP\RiderProjects\Employee Management API Project\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\HP\RiderProjects\Employee Management API Project\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\Employee Management API Project.csproj.AssemblyReference.cache
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\Employee Management API Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\Employee Management API Project.AssemblyInfoInputs.cache
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\Employee Management API Project.AssemblyInfo.cs
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\Employee Management API Project.csproj.CoreCompileInputs.cache
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\Employee Management API Project.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\Employee Management API Project.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\staticwebassets\msbuild.Employee Management API Project.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\staticwebassets\msbuild.build.Employee Management API Project.props
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Employee Management API Project.props
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Employee Management API Project.props
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\scopedcss\bundle\Employee Management API Project.styles.css
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\Employee.DA2744CA.Up2Date
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\Employee Management API Project.dll
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\refint\Employee Management API Project.dll
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\Employee Management API Project.pdb
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\Employee Management API Project.genruntimeconfig.cache
+C:\Users\HP\RiderProjects\Employee Management API Project\obj\Debug\net8.0\ref\Employee Management API Project.dll
